@@ -1,0 +1,12 @@
+EVA FIT · Publicació a GitHub Pages
+
+1. Crea un repositori nou a GitHub (per exemple: eva-fit), públic.
+2. Puja TOT el contingut d'aquesta carpeta a l'arrel del repositori (index.html ha de quedar a l'arrel).
+3. A Settings > Pages, en "Build and deployment", tria "Deploy from a branch", branca main i carpeta /(root). Desa.
+4. Espera 1-2 minuts. L'app serà a https://EL-TEU-USUARI.github.io/eva-fit/
+
+Instal·lar a l'iPhone: obre el link amb Safari > Compartir > "Afegeix a la pantalla d'inici".
+Instal·lar a Android: obre el link amb Chrome > menú (⋮) > "Instal·la l'aplicació".
+
+Les dades (historial, càrregues, mesures i configuració) es guarden només en aquest dispositiu.
+Després de la primera càrrega amb connexió, l'app funciona sense internet.
